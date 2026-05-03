@@ -1,0 +1,13 @@
+{
+  "name": "Hostel Khata",
+  "description": "A polished FinTech-grade shared ledger PWA for hostel mates to track expenses and optimize settlements in real-time.",
+  "requestFramePermissions": [
+    "notifications"
+  ],
+  "majorCapabilities": [
+    "Real-time expense syncing",
+    "Minimum cash flow settlement optimization",
+    "Google Authentication",
+    "PWA installability"
+  ]
+}
